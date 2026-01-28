@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Edit User</title></head>
+<body>
+<h1>Edit User</h1>
+<form th:action="@{/users/update}" method="post">
+    ID: <input name="id" th:value="${user.id}" readonly/><br/><br/>
+    Name: <input name="name" th:value="${user.name}"/><br/><br/>
+    Email: <input name="email" th:value="${user.email}"/><br/><br/>
+    Age: <input name="age" th:value="${user.age}"/><br/><br/>
+    <input type="submit" value="Update"/>
+    <a href="/users">Back</a>
+</form>
+</body>
+</html>
